@@ -8,6 +8,9 @@
   - Es necesario desarrollar la organización del equipo para poder manejar mayores niveles de complejidad.
     - Por ejemplo, el uso de control de versiones para integrar las contribuciones de código
     - Por ejemplo, el uso de standups meetings para ayudar a difundir el status de los participantes
+- Cómo podría ser un proceso de desarrollo...
+  - que permita manejar la complejidad progresivamente, según se vaya requiriendo
+  - que permita extender con facilidad un producto
 
 ## Ideas
 
