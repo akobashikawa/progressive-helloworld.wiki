@@ -3,6 +3,9 @@
 - He participado en el desarrollo de proyectos web usando diversas tecnologías (java, php, nodejs)
 - La forma de resolverlos ha sido centrada en el resultado
   - Es decir, visionar el producto terminado e ir tras esa visión
+  - Al no desarrollar un proceso formal para llegar al producto, un nuevo participante se ve obligado a descubrir el proceso usado por el anterior
+    - Dificulta el mantenimiento
+    - Dificulta la extensión
 - Cuando el desarrollo es en solitario, se suele avanzar rápidamente hasta cierto nivel de complejidad.
 - Cuando el desarrollo es en equipo, una organización trivial permite avanzar hasta cierto nivel de complejidad.
   - Es necesario desarrollar la organización del equipo para poder manejar mayores niveles de complejidad.
